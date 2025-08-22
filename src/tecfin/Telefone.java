@@ -5,15 +5,15 @@ public class Telefone {
     private String ddi;
     private String ddd;
     private String numero;
-    private TipoTelefone tipo;
+
 
     public Telefone() { }
 
-    public Telefone(String ddi, String ddd, String numero, TipoTelefone tipo) {
+    public Telefone(String ddi, String ddd, String numero) {
         this.ddi = ddi;
         this.ddd = ddd;
         this.numero = numero;
-        this.tipo = tipo;
+
     }
 
     public void exibirTelefone() {

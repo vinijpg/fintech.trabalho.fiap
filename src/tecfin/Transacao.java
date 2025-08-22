@@ -8,7 +8,6 @@ public class Transacao {
     private String descricao;
     private double valor;
     private LocalDate data;
-    private Categoria categoria;
     private  LocalDate vencimento;
     private double valorDaCota;
 

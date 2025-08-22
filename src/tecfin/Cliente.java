@@ -3,22 +3,24 @@ package tecfin;
 import java.time.LocalDate;
 import java.util.List;
 
-public class cliente {
+public class Cliente {
 
     private int idUsuario;
     private String nome;
     private String sobrenome;
     private LocalDate dataNascimento;
     private String fotoPerfil;
+    private String cpf;
 
     private List<Telefone> telefones;
     private List<Email> emails;
     private List<Transacao> transacoes;
     private List<MetaFinanceira> metas;
+    private List<Investimentos> investimentos;
 
-    public cliente() { }
+    public Cliente() { }
 
-    public cliente(int idUsuario, String nome, String sobrenome, LocalDate dataNascimento, String fotoPerfil) {
+    public Cliente(int idUsuario, String nome, String sobrenome, LocalDate dataNascimento, String fotoPerfil) {
         this.idUsuario = idUsuario;
         this.nome = nome;
         this.sobrenome = sobrenome;
